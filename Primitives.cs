@@ -2,8 +2,8 @@ namespace SoftRend
 {
     public static class Primitives
     {
-        static int W => Renderer.Width;
-        static int H => Renderer.Height;
+        static int W => Renderer.LogicalWidth;
+        static int H => Renderer.LogicalHeight;
 
         static uint[] Pixels => Renderer.Buffer;
 
